@@ -948,7 +948,7 @@ export default function App() {
             />
           </div>
         ) : (
-          <div className="animate-in fade-in grid gap-4 duration-300 [grid-template-columns:repeat(auto-fill,minmax(270px,1fr))]">
+          <div className="game-grid grid gap-4 [grid-template-columns:repeat(auto-fill,minmax(270px,1fr))]">
             {items.map((game) => (
               <GameCard
                 key={game.id}
